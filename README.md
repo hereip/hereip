@@ -1,16 +1,57 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**hereip/hereip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# こんにちは! (Привет!)
 
-Here are some ideas to get you started:
+**Добро пожаловать на мой гитхабчик!**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Мне 11 лет](https://img.shields.io/badge/Возраст-11_лет-brightgreen?style=for-the-badge&logo=github)
+![День рождения](https://img.shields.io/badge/ДР-04.12.2014-blue?style=for-the-badge&logo=calendar)
+
+</div>
+
+---
+
+### Обо мне
+- Мне **11 лет** (родился 4 декабря 2014 года).
+- Знаю языки: **Ren'Py** и немного **Python**.
+- Люблю *вайбкодить* — здесь много проектов, сделанных с помощью ИИ.
+- Учу японский язык и планирую крутые проекты!
+
+### Мой стек
+![Ren'Py](https://img.shields.io/badge/Ren'Py-FF7F50?style=for-the-badge&logo=renpy&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### ИИ для вайб-кодинга
+![ChatGPT](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-1E90FF?style=for-the-badge&logo=openai&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen_(Локально)-6A0DAD?style=for-the-badge&logo=alibabacloud&logoColor=white)
+![Mistral](https://img.shields.io/badge/Mistral-FF7000?style=for-the-badge&logo=mistral&logoColor=white)
+
+---
+
+### Мои проекты
+
+**В планах:**
+- **Konnikana** — обучалка японскому языку.
+
+**Создаются прямо сейчас:**
+- **ElyRizon** — форк Horizon с поддержкой ely.by.
+- **HereList** — плеер для YouTube Music.
+
+---
+
+### Как со мной связаться
+
+<div align="center">
+
+[![Личный Telegram](https://img.shields.io/badge/Личный_ТГ-@hereip-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/hereip)
+[![ТГ канал](https://img.shields.io/badge/ТГ_канал-@hereip_chan-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/hereip_chan)
+[![ТГ проекты](https://img.shields.io/badge/ТГ_проекты-@hereprojects-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/hereprojects)
+
+<br>
+
+[![Email](https://img.shields.io/badge/Email-hereip.music@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hereip.music@gmail.com)
+
+*Отвечаю на электронную почту редко, лучше писать в Telegram!*
+
+</div>
