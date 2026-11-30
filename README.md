@@ -31,6 +31,7 @@
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-1E90FF?style=for-the-badge&logo=openai&logoColor=white)
 ![Qwen](https://img.shields.io/badge/Qwen_(Локально)-6A0DAD?style=for-the-badge&logo=alibabacloud&logoColor=white)
 ![Mistral](https://img.shields.io/badge/Mistral-FF7000?style=for-the-badge&logo=mistral&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/google%20gemini-8E75B2?style=for-the-badge&logo=google%20gemini&logoColor=white)
 
 ---
 
